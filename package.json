@@ -1,0 +1,14 @@
+{
+  "name": "personal-ai-study-agent",
+  "private": true,
+  "scripts": {
+    "test": "node test_catalog.js && node test_frontend.js",
+    "test:e2e": "playwright test",
+    "test:a11y": "playwright test tests/accessibility.spec.js",
+    "audit:security": "npm audit --audit-level=high"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.55.0"
+  }
+}
