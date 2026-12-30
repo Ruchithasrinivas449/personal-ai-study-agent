@@ -101,6 +101,4 @@ Ruchitha Srinivas
 
 GitHub: https://github.com/Ruchithasrinivas449
 
-Ruchitha Srinivas
 
-GitHub: https://github.com/Ruchithasrinivas449
